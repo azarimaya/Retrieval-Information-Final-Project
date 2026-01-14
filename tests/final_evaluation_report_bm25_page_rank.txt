@@ -1,0 +1,44 @@
+Query                                    | Time    | P@5   | P@10  | F1@30  | Harmonic
+-----------------------------------------------------------------------------------------------
+Mount Everest climbing expeditions       |  1.56s |  0.40 |  0.30 |   0.18 |   0.252
+Great Fire of London 1666                |  4.61s |  0.80 |  0.70 |   0.41 |   0.538
+Nanotechnology materials science         |  2.08s |  0.60 |  0.50 |   0.31 |   0.405
+Fossil fuels climate change              |  2.06s |  0.60 |  0.30 |   0.20 |   0.300
+DNA double helix discovery               |  1.77s |  0.80 |  0.80 |   0.48 |   0.599
+Printing press invention Gutenberg       |  2.11s |  1.00 |  1.00 |   0.52 |   0.685
+Ancient Egypt pyramids pharaohs          |  1.55s |  0.00 |  0.10 |   0.12 |   0.000
+Gothic literature Mary Shelley           |  2.39s |  0.80 |  0.70 |   0.42 |   0.548
+Robotics automation industry             |  1.57s |  0.80 |  0.60 |   0.25 |   0.377
+Television invention broadcast media     |  4.54s |  0.40 |  0.20 |   0.05 |   0.090
+Wright brothers first flight             |  2.66s |  0.60 |  0.50 |   0.43 |   0.503
+Steam locomotive transportation history  |  1.63s |  0.00 |  0.00 |   0.00 |   0.000
+Currency history gold standard           |  3.23s |  1.00 |  0.60 |   0.28 |   0.436
+Renaissance art Leonardo da Vinci        |  3.01s |  0.40 |  0.30 |   0.19 |   0.255
+Shakespeare plays Elizabethan theatre    |  2.38s |  0.40 |  0.40 |   0.30 |   0.345
+Solar eclipse astronomy observation      |  1.20s |  0.80 |  0.70 |   0.24 |   0.365
+Renaissance architecture Florence Italy  |  2.35s |  0.80 |  0.70 |   0.26 |   0.396
+Impressionism Monet Renoir               |  0.79s |  0.80 |  0.60 |   0.49 |   0.610
+Samurai code Bushido Japan               |  2.29s |  1.00 |  0.60 |   0.35 |   0.520
+Fossil record paleontology evidence      |  3.06s |  0.40 |  0.30 |   0.34 |   0.366
+Silk Road trade cultural exchange        |  4.12s |  0.40 |  0.60 |   0.29 |   0.333
+Industrial Revolution steam engines      |  2.16s |  0.80 |  0.80 |   0.29 |   0.429
+Green Revolution agriculture yield       |  2.55s |  0.80 |  0.80 |   0.43 |   0.560
+Quantum computing future technology      |  2.61s |  0.20 |  0.20 |   0.12 |   0.150
+Viking exploration North America         |  5.23s |  0.60 |  0.50 |   0.37 |   0.460
+Roman aqueducts engineering innovation   |  2.19s |  0.40 |  0.40 |   0.21 |   0.271
+Coffee history Ethiopia trade            |  1.53s |  0.80 |  0.80 |   0.30 |   0.438
+Stonehenge prehistoric monument          |  1.12s |  1.00 |  0.90 |   0.46 |   0.630
+Photography invention Daguerre           |  0.98s |  1.00 |  0.80 |   0.42 |   0.588
+Ballet origins France Russia             |  2.93s |  0.40 |  0.30 |   0.13 |   0.200
+
+========================================
+FINAL AVERAGES FOR REPORT:
+Avg Retrieval Time (g): 2.409 seconds
+Avg Precision@5: 0.6267
+Avg Precision@10: 0.5333
+Avg F1@30: 0.2945
+Avg Quality Score (f): 0.3883
+
+--- Caching Test ---
+Run 1: 2.1974s | Run 2: 2.1123s
+✅ No caching detected. System compliant.
